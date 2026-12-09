@@ -1,6 +1,6 @@
 ## CHANGELOG
 
-### 1.6.5 - In Development
+### 1.6.5 - December 9, 2026
 - Updated copyright notices in preparation for 2027
 - Dropped support for Python 3.10
 - Updated to work with PyAVD 6.5.x
