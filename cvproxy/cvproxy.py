@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 
 # CVProxy - CloudVision Proxy
-# Copyright (c) 2026 Chris Mason <chris@netnix.org>
+# Copyright (c) 2026-2027 Chris Mason <chris@netnix.org>
 #
 # Permission to use, copy, modify, and distribute this software for any
 # purpose with or without fee is hereby granted, provided that the above
@@ -26,7 +26,7 @@ from pyavd._cv.workflows.models import CloudVision, CVDevice, AvdDevice, CVEosCo
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 logging.getLogger().setLevel(logging.ERROR)
 
-__version__ = '1.6.4'
+__version__ = '1.6.5'
 
 schema = {
   'unevaluatedProperties': False,
@@ -219,7 +219,7 @@ def main(flag=[0], n_threads=4):
   try:
     if not os.getenv('JOURNAL_STREAM'):
       print(f'CVProxy v{__version__} - CloudVision Proxy')
-      print('Copyright (c) 2026 Chris Mason <chris@netnix.org>\n')
+      print('Copyright (c) 2026-2027 Chris Mason <chris@netnix.org>\n')
 
     parser = argparse.ArgumentParser(add_help=False)
     parser.add_argument('-s', action='store_true', required=True)

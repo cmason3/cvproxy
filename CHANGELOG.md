@@ -1,5 +1,10 @@
 ## CHANGELOG
 
+### 1.6.5 - In Development
+- Updated copyright notices in preparation for 2027
+- Dropped support for Python 3.10
+- Updated to work with PyAVD 6.5.x
+
 ### 1.6.4 - October 6, 2026
 - Updated to work with PyAVD 6.4.x
 
@@ -41,6 +46,7 @@
 - Initial release
 
 
+[1.6.5]: https://github.com/cmason3/cvproxy/compare/1.6.4...1.6.5
 [1.6.4]: https://github.com/cmason3/cvproxy/compare/1.6.3...1.6.4
 [1.6.3]: https://github.com/cmason3/cvproxy/compare/1.6.2...1.6.3
 [1.6.2]: https://github.com/cmason3/cvproxy/compare/1.0.8...1.6.2

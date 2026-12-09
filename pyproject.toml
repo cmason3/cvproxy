@@ -1,8 +1,8 @@
 [project]
 name = "cvproxy"
 dynamic = ["version"]
-requires-python = ">= 3.10"
-dependencies = ["pyavd~=6.4.0", "jsonschema"]
+requires-python = ">= 3.11"
+dependencies = ["pyavd~=6.5.0", "jsonschema"]
 authors = [{ name = "Chris Mason", email = "chris@netnix.org" }]
 description = "CVProxy - CloudVision Proxy"
 readme = "README.md"
